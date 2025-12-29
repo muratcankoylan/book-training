@@ -20,7 +20,7 @@ Trained on Gertrude Stein's "Three Lives" (1909):
 | Final Test Loss | 213 (from 7,584) |
 | Loss Reduction | 97% |
 | Training Time | ~15 min |
-| AI Detector Score | 100% Human (Pangram) |
+| AI Detector Score | ~50-70% Human (Pangram) |
 
 The model applies Stein's style to modern scenarios not in training data, confirming style transfer rather than memorization.
 
